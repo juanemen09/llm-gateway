@@ -1,0 +1,243 @@
+{
+  "router": {
+    "t_medium": 0.5,
+    "t_hard": 2.0,
+    "dev": {
+      "n": 30,
+      "exact": 0.967,
+      "under_routed": 0.0,
+      "over_routed": 0.033,
+      "confusion_true_x_pred": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          0,
+          10
+        ]
+      ]
+    },
+    "test": {
+      "n": 30,
+      "exact": 0.867,
+      "under_routed": 0.0,
+      "over_routed": 0.133,
+      "confusion_true_x_pred": [
+        [
+          9,
+          1,
+          0
+        ],
+        [
+          0,
+          7,
+          3
+        ],
+        [
+          0,
+          0,
+          10
+        ]
+      ]
+    }
+  },
+  "load": [
+    {
+      "requests": 600,
+      "success_rate": 1.0,
+      "cache_hit_rate": 0.0,
+      "fallbacks": 1,
+      "retries": 24,
+      "hedges": 0,
+      "coalesced": 0,
+      "breaker_skips": 0,
+      "cost_usd": 5.59423,
+      "p50_ms": 1473.5,
+      "p95_ms": 2642.9,
+      "p99_ms": 3534.6,
+      "by_model": {
+        "large-a": 422,
+        "large-b": 178
+      },
+      "scenario": "always-large (no routing)",
+      "adequate_rate": 1.0,
+      "wall_s": 27.5
+    },
+    {
+      "requests": 600,
+      "success_rate": 1.0,
+      "cache_hit_rate": 0.0,
+      "fallbacks": 0,
+      "retries": 13,
+      "hedges": 0,
+      "coalesced": 0,
+      "breaker_skips": 0,
+      "cost_usd": 0.0341,
+      "p50_ms": 256.3,
+      "p95_ms": 464.3,
+      "p99_ms": 574.0,
+      "by_model": {
+        "small-a": 521,
+        "small-b": 79
+      },
+      "scenario": "always-small (no routing)",
+      "adequate_rate": 0.3283,
+      "wall_s": 4.3
+    },
+    {
+      "requests": 600,
+      "success_rate": 1.0,
+      "cache_hit_rate": 0.0,
+      "fallbacks": 0,
+      "retries": 21,
+      "hedges": 0,
+      "coalesced": 0,
+      "breaker_skips": 0,
+      "cost_usd": 2.44062,
+      "p50_ms": 700.0,
+      "p95_ms": 2205.2,
+      "p99_ms": 2992.3,
+      "by_model": {
+        "small-a": 143,
+        "medium-a": 96,
+        "small-b": 44,
+        "large-a": 94,
+        "medium-b": 82,
+        "large-b": 141
+      },
+      "scenario": "router",
+      "adequate_rate": 1.0,
+      "wall_s": 16.6
+    },
+    {
+      "requests": 600,
+      "success_rate": 1.0,
+      "cache_hit_rate": 0.2117,
+      "fallbacks": 0,
+      "retries": 18,
+      "hedges": 0,
+      "coalesced": 33,
+      "breaker_skips": 0,
+      "cost_usd": 1.97428,
+      "p50_ms": 571.4,
+      "p95_ms": 2107.5,
+      "p99_ms": 2825.2,
+      "by_model": {
+        "small-a": 138,
+        "medium-a": 129,
+        "small-b": 6,
+        "large-a": 27,
+        "medium-b": 8,
+        "large-b": 165
+      },
+      "scenario": "router + cache",
+      "adequate_rate": 1.0,
+      "wall_s": 13.1
+    },
+    {
+      "requests": 300,
+      "success_rate": 0.6167,
+      "cache_hit_rate": 0.0,
+      "fallbacks": 0,
+      "retries": 0,
+      "hedges": 0,
+      "coalesced": 0,
+      "breaker_skips": 0,
+      "cost_usd": 0.94702,
+      "p50_ms": 666.4,
+      "p95_ms": 2039.8,
+      "p99_ms": 2461.4,
+      "by_model": {
+        "small-a": 74,
+        "small-b": 12,
+        "large-a": 13,
+        "large-b": 86
+      },
+      "scenario": "outage, no fallback/retry",
+      "adequate_rate": 0.6167,
+      "wall_s": 8.2
+    },
+    {
+      "requests": 300,
+      "success_rate": 1.0,
+      "cache_hit_rate": 0.0,
+      "fallbacks": 45,
+      "retries": 20,
+      "hedges": 0,
+      "coalesced": 0,
+      "breaker_skips": 62,
+      "cost_usd": 1.26266,
+      "p50_ms": 1020.3,
+      "p95_ms": 3167.1,
+      "p99_ms": 4547.7,
+      "by_model": {
+        "small-a": 77,
+        "large-a": 21,
+        "medium-b": 91,
+        "small-b": 11,
+        "large-b": 100
+      },
+      "scenario": "outage, retries + fallback + breaker",
+      "adequate_rate": 1.0,
+      "wall_s": 10.1
+    },
+    {
+      "requests": 300,
+      "success_rate": 1.0,
+      "cache_hit_rate": 0.0,
+      "fallbacks": 0,
+      "retries": 15,
+      "hedges": 0,
+      "coalesced": 0,
+      "breaker_skips": 0,
+      "cost_usd": 1.25129,
+      "p50_ms": 698.9,
+      "p95_ms": 3560.8,
+      "p99_ms": 4880.7,
+      "by_model": {
+        "small-a": 75,
+        "medium-a": 68,
+        "large-a": 27,
+        "small-b": 13,
+        "large-b": 94,
+        "medium-b": 23
+      },
+      "scenario": "high latency variance, no hedging",
+      "adequate_rate": 1.0,
+      "wall_s": 11.8
+    },
+    {
+      "requests": 300,
+      "success_rate": 1.0,
+      "cache_hit_rate": 0.0,
+      "fallbacks": 0,
+      "retries": 10,
+      "hedges": 124,
+      "coalesced": 0,
+      "breaker_skips": 0,
+      "cost_usd": 1.2557,
+      "p50_ms": 714.0,
+      "p95_ms": 2337.2,
+      "p99_ms": 3310.1,
+      "by_model": {
+        "small-a": 73,
+        "medium-a": 42,
+        "large-a": 62,
+        "small-b": 15,
+        "large-b": 59,
+        "medium-b": 49
+      },
+      "scenario": "high latency variance, hedging at 900ms",
+      "adequate_rate": 1.0,
+      "wall_s": 9.9
+    }
+  ]
+}

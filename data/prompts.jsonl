@@ -1,0 +1,60 @@
+{"id": "p01", "tier": 1, "prompt": "¿Cuál es la capital de Ecuador?"}
+{"id": "p02", "tier": 1, "prompt": "What is 15% of 200?"}
+{"id": "p03", "tier": 1, "prompt": "Hola, ¿cómo estás?"}
+{"id": "p04", "tier": 1, "prompt": "Convert 5 km to miles."}
+{"id": "p05", "tier": 1, "prompt": "¿Qué día de la semana fue el 1 de enero de 2026?"}
+{"id": "p06", "tier": 1, "prompt": "Give me a synonym for 'fast'."}
+{"id": "p07", "tier": 1, "prompt": "Pon esta frase en mayúsculas: buenos días"}
+{"id": "p08", "tier": 1, "prompt": "What does HTTP 404 mean?"}
+{"id": "p09", "tier": 1, "prompt": "¿Cuántos centímetros tiene un metro?"}
+{"id": "p10", "tier": 1, "prompt": "Spell 'necessary'."}
+{"id": "p11", "tier": 1, "prompt": "¿Quién escribió Cien años de soledad?"}
+{"id": "p12", "tier": 1, "prompt": "Is Python case sensitive?"}
+{"id": "p13", "tier": 1, "prompt": "Dame tres colores primarios."}
+{"id": "p14", "tier": 1, "prompt": "What port does HTTPS use by default?"}
+{"id": "p15", "tier": 1, "prompt": "¿Qué significa la sigla API?"}
+{"id": "p16", "tier": 1, "prompt": "Thanks, that's all!"}
+{"id": "p17", "tier": 1, "prompt": "Ordena alfabéticamente: pera, manzana, uva"}
+{"id": "p18", "tier": 1, "prompt": "What year did the Berlin Wall fall?"}
+{"id": "p19", "tier": 1, "prompt": "¿Es el 17 un número primo?"}
+{"id": "p20", "tier": 1, "prompt": "Translate 'gato' to English."}
+{"id": "p21", "tier": 2, "prompt": "Explain how a hash map handles collisions."}
+{"id": "p22", "tier": 2, "prompt": "Escribe una función en Python que invierta una cadena."}
+{"id": "p23", "tier": 2, "prompt": "Resume en tres puntos las ventajas de usar Docker."}
+{"id": "p24", "tier": 2, "prompt": "Write a SQL query that returns the 5 most recent orders per customer."}
+{"id": "p25", "tier": 2, "prompt": "¿Por qué el cielo es azul? Explícalo de forma sencilla."}
+{"id": "p26", "tier": 2, "prompt": "Explain the difference between TCP and UDP."}
+{"id": "p27", "tier": 2, "prompt": "Escribe un regex que valide un correo electrónico básico."}
+{"id": "p28", "tier": 2, "prompt": "Summarize the main idea of the CAP theorem."}
+{"id": "p29", "tier": 2, "prompt": "Traduce al inglés este párrafo: 'El equipo terminó el proyecto a tiempo y el cliente quedó contento con los resultados.'"}
+{"id": "p30", "tier": 2, "prompt": "How does garbage collection work in Java?"}
+{"id": "p31", "tier": 2, "prompt": "Explica qué es un índice en una base de datos y cuándo conviene usarlo."}
+{"id": "p32", "tier": 2, "prompt": "Write a bash one-liner that counts lines in all .py files."}
+{"id": "p33", "tier": 2, "prompt": "¿Cómo funciona el algoritmo de búsqueda binaria?"}
+{"id": "p34", "tier": 2, "prompt": "Explain what a JWT is and how it is validated."}
+{"id": "p35", "tier": 2, "prompt": "Escribe un correo corto pidiendo una reunión para el jueves."}
+{"id": "p36", "tier": 2, "prompt": "Compare lists and tuples in Python."}
+{"id": "p37", "tier": 2, "prompt": "Explica la diferencia entre precisión y recall."}
+{"id": "p38", "tier": 2, "prompt": "Write a JavaScript function that debounces another function."}
+{"id": "p39", "tier": 2, "prompt": "¿Qué es la normalización en bases de datos? Explica 1FN, 2FN y 3FN."}
+{"id": "p40", "tier": 2, "prompt": "Summarize what RAG means in LLM applications."}
+{"id": "p41", "tier": 3, "prompt": "Design the architecture for a multi-tenant RAG service with per-tenant access control, explain the trade-offs between a shared vector index and per-tenant indexes, and propose how to evaluate retrieval quality per tenant."}
+{"id": "p42", "tier": 3, "prompt": "Demuestra paso a paso que la raíz cuadrada de 2 es irracional."}
+{"id": "p43", "tier": 3, "prompt": "Debug this: my async Python worker deadlocks when two tasks await the same lock inside a loop. ```async def w(): async with lock: await other()``` What are the likely causes and fixes?"}
+{"id": "p44", "tier": 3, "prompt": "Diseña un plan de migración de una base de datos monolítica en PostgreSQL a microservicios sin tiempo de inactividad. Debe incluir restricciones de consistencia y un plan de rollback."}
+{"id": "p45", "tier": 3, "prompt": "Optimize this SQL for a 200M-row table and explain the trade-offs of each index: SELECT * FROM events WHERE user_id = ? AND ts > ? ORDER BY ts DESC LIMIT 50"}
+{"id": "p46", "tier": 3, "prompt": "Analyze the trade-offs between eventual and strong consistency for a payments ledger, and design a reconciliation process."}
+{"id": "p47", "tier": 3, "prompt": "Refactor this 300-line class into smaller components following SOLID, and justify each split. Requirements: keep the public API stable."}
+{"id": "p48", "tier": 3, "prompt": "Compara LangGraph, CrewAI y AutoGen para un sistema multiagente en producción y diseña una arquitectura con supervisor, considerando costos, observabilidad y manejo de errores."}
+{"id": "p49", "tier": 3, "prompt": "Derive the gradient of the softmax cross-entropy loss with respect to the logits, step by step."}
+{"id": "p50", "tier": 3, "prompt": "Plan a 3-month roadmap to reduce LLM inference cost by 50% without hurting quality. Constraints: must keep p95 latency under 2s; must support Spanish and English."}
+{"id": "p51", "tier": 3, "prompt": "Analiza por qué un modelo de clasificación tiene buena precisión en validación pero falla en producción, y diseña un plan de monitoreo de drift."}
+{"id": "p52", "tier": 3, "prompt": "Design a rate limiter for a distributed API gateway across 5 regions. What are the trade-offs between token bucket and sliding window? How would you handle clock skew?"}
+{"id": "p53", "tier": 3, "prompt": "Prove that any comparison-based sorting algorithm needs Omega(n log n) comparisons in the worst case."}
+{"id": "p54", "tier": 3, "prompt": "Diseña un sistema de evaluación continua para un chatbot de atención al cliente: métricas, conjunto de pruebas, umbrales de alerta y cómo detectar regresiones tras cada despliegue."}
+{"id": "p55", "tier": 3, "prompt": "My Kubernetes pods keep getting OOMKilled only under peak load. Debug step by step: what would you check, in which order, and how would you fix it?"}
+{"id": "p56", "tier": 3, "prompt": "Architect an event-driven order system with exactly-once processing guarantees; discuss outbox pattern, idempotency keys and failure modes."}
+{"id": "p57", "tier": 3, "prompt": "Analiza los trade-offs entre fine-tuning y RAG para un asistente legal en español y propone un plan de evaluación."}
+{"id": "p58", "tier": 3, "prompt": "Design a caching strategy for an LLM gateway, including semantic caching, invalidation and how to measure its effect on quality."}
+{"id": "p59", "tier": 3, "prompt": "Optimiza este algoritmo O(n^2) que busca pares que suman k y demuestra la complejidad de tu solución."}
+{"id": "p60", "tier": 3, "prompt": "Plan the incident response for a data leak in a SaaS product: first hour, first day, first week, with owners and communication steps."}

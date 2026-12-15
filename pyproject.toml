@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llmgw"
+version = "0.1.0"
+description = "LLM gateway: cost-aware model routing, retries, fallbacks, circuit breakers, hedging, caching and metrics"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["fastapi>=0.110", "pydantic>=2"]
+
+[project.optional-dependencies]
+llm = ["anthropic>=0.40"]
+dev = ["pytest>=8", "httpx>=0.27", "uvicorn>=0.29"]
+
+[tool.setuptools]
+packages = ["llmgw"]
